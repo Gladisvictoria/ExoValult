@@ -1,0 +1,7 @@
+const INTERVIEW_QS = [
+  { q:"Explain the component lifecycle in React.", tag:"React", a:"React components go through mounting, updating, and unmounting phases. With hooks, useEffect handles lifecycle events — an empty dependency array mimics componentDidMount, returning a function mimics componentWillUnmount." },
+  { q:"What is the difference between REST and GraphQL?", tag:"Architecture", a:"REST uses fixed endpoints returning predefined data shapes, while GraphQL uses a single endpoint where clients specify exactly what data they need. GraphQL reduces over-fetching and under-fetching issues common in REST." },
+  { q:"How would you optimize a slow React app?", tag:"Performance", a:"Key strategies: memoization with React.memo/useMemo/useCallback, lazy loading with React.lazy, code splitting, virtualization for long lists (react-virtual), and avoiding unnecessary re-renders by lifting state correctly." },
+  { q:"Describe your approach to responsive design.", tag:"CSS", a:"I use a mobile-first approach with CSS custom properties for theming, clamp() for fluid typography, CSS Grid and Flexbox for layouts, and media queries only when needed. I also test on real devices." },
+  { q:"What is the difference between == and === in JavaScript?", tag:"JS Basics", a:"== performs type coercion before comparison (so '5' == 5 is true), while === is strict equality checking both value and type ('5' === 5 is false). Always prefer === to avoid unexpected bugs." }
+];
