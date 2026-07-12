@@ -20,8 +20,11 @@ function DashboardPage({ setPage }) {
   return (
     <div className="dashboard page-enter">
       <div style={{marginBottom:32}}>
-        <div className="section-label">✦ Dashboard</div>
-        <h1 className="section-title" style={{marginBottom:6}}>Welcome back, <span className="gradient-text">Builder</span> 👋</h1>
+          <div className="hero-badge">
+    <span className="glow-dot"></span>
+    DASHBOARD
+   </div>
+        <h1 className="section-title" style={{marginBottom:6}}>Welcome back, <span className="orange-glow">Builder</span> 👋</h1>
         <p style={{color:"var(--text-dim)",fontSize:15}}>Here's your learning progress at a glance.</p>
       </div>
 

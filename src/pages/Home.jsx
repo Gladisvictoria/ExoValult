@@ -1,3 +1,5 @@
+import workingWoman from "../assets/working-woman-img-removebg-preview.png";
+
 function HomePage({ setPage }) {
   const features = [
     { icon:"⚡", title:"AI Task Generation", desc:"Describe your skill goals and get personalized, real-world projects generated instantly." },
@@ -17,31 +19,87 @@ function HomePage({ setPage }) {
     <div className="page-enter">
       {/* HERO */}
       <section className="hero">
-        <div className="hero-bg-glow g1" />
-        <div className="hero-bg-glow g2" />
-        <div className="hero-badge"><span className="hero-badge-dot"/> AI-Powered Learning Platform</div>
-        <h1>Stop Watching Tutorials.<br/><span className="accent">Start Building Real Projects.</span></h1>
-        <p className="hero-sub">SkillForge generates personalized, hands-on projects tailored to your skill level — so you learn by doing, not by watching.</p>
-        <div className="hero-actions">
-          <button className="btn-primary" onClick={() =>{console.log("HOME BUTTON CLICKED"); setPage("generate")}}>Generate My Project ✦</button>
-          <button className="btn-secondary" onClick={() => setPage("dashboard")}>View Dashboard →</button>
+
+      {/* <div className="hero-bg-glow g1" />
+      <div className="hero-bg-glow g2" /> */}
+         <div className="hero-badge">
+        <span className="hero-badge-dot"/>
+        AI-Powered Learning Platform
+         </div>
+
+
+
+
+      <div className="hero-content">
+
+           <div className="hero-left">
+             <img src={workingWoman} alt="Learning" />
+           </div>
+
+          <div className="hero-right">
+
+                <h1 className="hero-title">
+                   <span className="orange-glow">STOP</span>
+                   <br/>
+                    <span className="accent">Consuming Content</span>
+                <br />  
+                 <span className="orange-glow">START</span>   <br/>
+                    <span className="accent">Creating Value</span>
+                </h1>
+
+
+          </div>
+
+      </div>
+
+
+<p className="hero-sub">
+  ExoVault helps you move beyond tutorials,
+  build real-world projects, and create a
+  portfolio that showcases what you can
+  actually create.
+</p>
+
+<div className="hero-actions">
+  <button
+    className="btn-primary"
+    onClick={() => setPage("generate")}
+  >
+    Generate My Project ✦
+  </button>
+
+  <button
+    className="btn-secondary"
+    onClick={() => setPage("dashboard")}
+  >
+    View Dashboard →
+  </button>
+</div>
+
+  <div className="hero-stats">
+    {[
+      ["2.4k+","Active Learners"],
+      ["180+","Projects Generated"],
+      ["94%","Completion Rate"],
+      ["4.9★","User Rating"]
+    ].map(([n,l]) => (
+      <div className="stat" key={l}>
+        <div className="stat-num">
+          <span>{n}</span>
         </div>
-        <div className="hero-stats">
-          {[["2.4k+","Active Learners"],["180+","Projects Generated"],["94%","Completion Rate"],["4.9★","User Rating"]].map(([n,l]) => (
-            <div className="stat" key={l}>
-              <div className="stat-num"><span>{n}</span></div>
-              <div className="stat-label">{l}</div>
-            </div>
-          ))}
-        </div>
-      </section>
+        <div className="stat-label">{l}</div>
+      </div>
+    ))}
+  </div>
+
+</section>
 
       {/* FEATURES */}
       <div className="section">
         <div className="section-header">
           <div className="section-label">✦ Features</div>
           <h2 className="section-title">Everything You Need to<br/>Level Up Your Skills</h2>
-          <p className="section-sub">From project generation to interview prep — SkillForge has your entire learning journey covered.</p>
+          <p className="section-sub">From project generation to interview prep — ExoVault has your entire learning journey covered.</p>
         </div>
         <div className="features-grid">
           {features.map(f => (
@@ -58,7 +116,7 @@ function HomePage({ setPage }) {
       <div className="section">
         <div className="section-header">
           <div className="section-label">✦ Process</div>
-          <h2 className="section-title">How SkillForge Works</h2>
+          <h2 className="section-title">How ExoVault Works</h2>
           <p className="section-sub">Four simple steps from picking a skill to building something you're proud of.</p>
         </div>
         <div style={{maxWidth:560}}>
@@ -87,8 +145,8 @@ function HomePage({ setPage }) {
       </div>
 
       <footer className="footer">
-        <div className="footer-logo">Skill<span>Forge</span></div>
-        <p>Built to help you learn by doing. © 2025 SkillForge.</p>
+        <div className="footer-logo">Exo<span>Vault</span></div>
+        <p>Built to help you learn by doing. © 2025 ExoVault.</p>
       </footer>
     </div>
   );

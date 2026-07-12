@@ -32,8 +32,11 @@ const [answers, setAnswers] = useState([]);
   return (
     <div className="interview page-enter">
       <div style={{marginBottom:32}}>
-        <div className="section-label">✦ Interview Prep</div>
-        <h1 className="section-title" style={{marginBottom:6}}>Ace Your <span className="gradient-text">Technical Interview</span></h1>
+                  <div className="hero-badge">
+    <span className="glow-dot"></span>
+    INTERVIEW PRACTICE
+   </div>
+        <h1 className="section-title" style={{marginBottom:6}}>Ace Your <span className="orange-glow">Technical Interview</span></h1>
         <p style={{color:"var(--text-dim)",fontSize:15}}>Upload your project and practice with AI-generated questions tailored to what you built.</p>
       </div>
 

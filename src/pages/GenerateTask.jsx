@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-
+import workingBoy from "../assets/generateTask-boy-img.png";
 
 const SKILLS = ["Web Development", "AI & ML", "UI/UX", "Cybersecurity"];
 
@@ -55,11 +55,60 @@ function GeneratePage({ setPage, setProject }) {
   const pct = tasks.length ? Math.round((doneCount/tasks.length)*100) : 0;
 
   return (
-    <div className="gen-page page-enter">
-      <div className="hero-badge" style={{marginBottom:16}}><span className="glow-dot"/> AI Task Generator</div>
-      <h1 className="gen-title">Generate Your <span className="gradient-text">Learning Project</span></h1>
-      <p className="gen-sub">Select your skill area, difficulty, and project type — let AI do the rest.</p>
+ <div className="gen-page page-enter">
+  <div className="generate-hero">
 
+   <div className="hero-badge">
+    <span className="glow-dot"></span>
+    AI PROJECT GENERATOR
+   </div>
+
+   <div className="hero-main">
+
+    <div className="hero-image">
+      <img src={workingBoy} alt="Project Generation" />
+    </div>
+
+    <div className="hero-heading">
+    <h1 className="hero-title">
+  Turn Your Learning Goals
+  
+  Into <br /> <span className="orange-glow">Real Projects</span>
+</h1>
+    </div>
+
+  </div>
+
+  <div className="hero-features">
+
+    <div className="feature-item">
+      <span>🎯</span>
+      <div>
+        <h4>Define Your Goals</h4>
+        <p>Choose your skill area and experience level.</p>
+      </div>
+    </div>
+
+    <div className="feature-item">
+      <span>⚡</span>
+      <div>
+        <h4>Get A Personalized Project</h4>
+        <p>Receive a project tailored to your interests.</p>
+      </div>
+    </div>
+
+    <div className="feature-item">
+      <span>🚀</span>
+      <div>
+        <h4>Learn By Building</h4>
+        <p>Follow tasks and gain practical experience.</p>
+      </div>
+    </div>
+
+  </div>
+
+
+</div>
       <div className="form-card">
         <div className="form-grid">
           <div className="form-group">
